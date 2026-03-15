@@ -1,0 +1,83 @@
+# Tic Tac Toe Game 🎮
+
+**Author:** Mohamed Elhadi  
+**Language:** C  
+**Platform:** Windows (uses `Sleep()` and `system("cls")`)
+
+---
+
+## Overview
+
+A simple **Tic Tac Toe** console game in C. You can play against another player or against the computer. The game keeps track of scores, handles ties, and resets the board after each round.
+
+---
+
+## Features
+
+- Two-player mode or player vs computer mode.
+- Keeps score between rounds.
+- Resets the board after each game.
+- Highlights the winner of each round.
+- Detects draws (tie games).
+- Customizable player names.
+- Handles invalid inputs gracefully.
+
+---
+
+## Screenshots
+
+### 1. Program Start
+
+Starting screen showing the developer's name and the game title.  
+![Program Start](images/Program_Start.png)
+
+### 2. Game Mode
+
+Choose to play against the computer or another player.  
+![Game Mode](images/Game_Mode.png)
+
+### 3. Game Board
+
+The board during gameplay.  
+![Board](images/Boerd.png)
+
+### 4. Print The Winner
+
+Displays the winner after a round finishes.  
+![Print The Winner](images/Print_The_Winner.png)
+
+---
+
+## How to Play
+
+1. Run the program.
+2. Choose whether to input player names or skip.
+3. Select the game mode (Player vs Player / Player vs Computer).
+4. Players take turns entering a number corresponding to the board cell.
+5. The game announces the winner or a draw.
+6. Optionally, continue playing new rounds with the score carried over.
+
+---
+
+## Compilation
+
+Compile all files together in a C compiler. Example using GCC:
+
+```bash
+gcc main.c TicTacToe.c -o TicTacToe.exe
+```
+
+## Run the executable:
+
+.\TicTacToe.exe
+
+## Planned Features
+
+- Implement smarter AI for the computer player.
+- Add graphical interface instead of console.
+- Add sound effects for moves and wins.
+- Save high scores to a file.
+
+## License
+
+This project is free to use and modify. You can copy, distribute, and adapt it for personal or educational purposes.
